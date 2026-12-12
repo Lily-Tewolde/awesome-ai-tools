@@ -9,3 +9,4 @@ Fun ways to learn something new, from coding to how a car works.
 - **[Learn Anything](https://learn-anything.xyz)**: Open source maps of topics in science, tech, art and more, with curated resources for each one.
 - **[Learn Arduino](https://learn-arduino-red.vercel.app)**: Free 3D lessons where you wire up LEDs, buttons, sensors and motors on a virtual Arduino, then run the code and watch it work.
 - **[Spark to Wheels](https://spark-to-wheels.vercel.app)**: Learn how a car works in animated 3D, from the ignition spark to the brakes and suspension. Same maker as Designed to Scale and Learn Arduino.
+- **[Robotics Lab](https://robotics-lab-app.vercel.app)**: Explore eight common robot-builder boards in 3D, wire them up on a workbench and quiz yourself on the parts.
