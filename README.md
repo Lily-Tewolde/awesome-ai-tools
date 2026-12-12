@@ -19,6 +19,7 @@ I'm always finding cool tools and websites, so I'm keeping them all here. Whenev
 | [Food and cooking](categories/food-and-cooking.md) | Recipes and meal ideas |
 | [Books and reading](categories/books-and-reading.md) | Free books and ebooks |
 | [Content creation](categories/content-creation.md) | Video effects and tools for making content |
+| [News and world](categories/news-and-world.md) | What's happening around the world |
 
 More categories are coming as I add things.
 
