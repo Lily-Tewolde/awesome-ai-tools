@@ -11,6 +11,7 @@ I'm always finding cool tools and websites, so I'm keeping them all here. Whenev
 | [Tools to build apps](categories/build-apps.md) | What I use to plan, design, build and track apps, plus starter stacks and a real build of mine |
 | [Studying and learning](categories/studying-and-learning.md) | Interactive courses, 3D lessons and study tools |
 | [Deals and shopping](categories/deals-and-shopping.md) | Deal roundups and the tricks apps use to get you spending |
+| [Online safety and privacy](categories/online-safety-and-privacy.md) | See what's out there about you, and test how secure things are |
 
 More categories are coming as I add things.
 

@@ -1,0 +1,9 @@
+[Back to all categories](../README.md)
+
+# Online safety and privacy
+
+Tools to see what's findable about you online, and to test how secure things are.
+
+⚠️ Only use these on yourself, or on systems you have permission to test.
+
+- **[Sherlock](https://github.com/sherlock-project/sherlock)** (Advanced): Type in a username and see every social network it's registered on. It runs from the terminal.
