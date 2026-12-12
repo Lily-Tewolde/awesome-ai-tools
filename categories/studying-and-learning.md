@@ -12,3 +12,4 @@ Fun ways to learn something new, from coding to how a car works.
 - **[Robotics Lab](https://robotics-lab-app.vercel.app)**: Explore eight common robot-builder boards in 3D, wire them up on a workbench and quiz yourself on the parts.
 - **[Human Atlas](https://atlas.taim.best)**: An interactive 3D atlas of the human body. Show the organ systems and look at each part up close.
 - **[Codédex](https://www.codedex.io)**: Learn to code like you're playing a game, set in a fantasy world. For kids and adults.
+- **[EngGroom](https://www.enggroom.com)**: Free engineering projects with source code, mostly for final-year students. It looks a little old.
