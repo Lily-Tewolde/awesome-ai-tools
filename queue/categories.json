@@ -58,5 +58,10 @@
     "title": "Travel",
     "intro": "Handy when you're on the go.",
     "blurb": "Handy stuff for when you're away"
+  },
+  "productivity": {
+    "title": "Productivity",
+    "intro": "Sites that save you time and help you get things done.",
+    "blurb": "Shortcuts and time-savers for everyday work"
   }
 }
