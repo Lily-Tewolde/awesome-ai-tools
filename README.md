@@ -13,6 +13,7 @@ I'm always finding cool tools and websites, so I'm keeping them all here. Whenev
 | [Deals and shopping](categories/deals-and-shopping.md) | Deal roundups and the tricks apps use to get you spending |
 | [Online safety and privacy](categories/online-safety-and-privacy.md) | See what's out there about you, and test how secure things are |
 | [Design](categories/design.md) | Inspo, color tools, mockups and design systems |
+| [Building for the web](categories/building-for-the-web.md) | Dev tools and skills for your coding agent |
 
 More categories are coming as I add things.
 
