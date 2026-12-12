@@ -14,3 +14,4 @@ Fun ways to learn something new, from coding to how a car works.
 - **[Codédex](https://www.codedex.io)**: Learn to code like you're playing a game, set in a fantasy world. For kids and adults.
 - **[EngGroom](https://www.enggroom.com)**: Free engineering projects with source code, mostly for final-year students. It looks a little old.
 - **[Coddy](https://coddy.tech)**: Free bite-size lessons for Python, JavaScript, SQL and 15+ other languages, plus math and science.
+- **[Old Maps Online](https://www.oldmapsonline.org)**: Pick a spot on the map and find old maps of it from libraries around the world.
