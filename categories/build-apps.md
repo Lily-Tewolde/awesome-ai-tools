@@ -292,6 +292,7 @@ For running your week, your notes and your team without the busywork.
 | Raycast | Mac launcher with AI built in | Intermediate | You're not on a Mac. |
 | Claude Code | AI agent that builds and edits code from your terminal | Advanced | You've never opened a terminal. Start with Lovable. |
 | Cursor | AI code editor | Advanced | You don't want to read any code yet. Start with Lovable. |
+| Arbor | Maps your code so you or your AI agent can see what calls what, and what breaks if you change something | Advanced | You're not working in a codebase yet. Start with Lovable. |
 | n8n | Self-hostable workflow automation with AI steps | Advanced | Zapier / Make already does what you need. |
 | Claude API + MCP | Build your own AI agents connected to your tools | Advanced | A ready-made connector already does the job. |
 
