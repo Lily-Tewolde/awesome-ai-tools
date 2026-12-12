@@ -9,3 +9,4 @@ Design inspo, color tools and design systems I like.
 - **[ArchiDiagram](https://archidiagram.com)** (Intermediate): Diagram tools, templates and free tutorials for architecture, plus a browser app for 3D site, sun and wind diagrams.
   - ⚠️ Good to know: lots of it is free, but the Pro features are only free for 14 days.
 - **[60fps.design](https://60fps.design)**: Real animations from top iOS apps, broken down frame by frame so you can study them.
+- **[Architextures](https://architextures.org)**: A library of seamless textures and materials for architects and designers to use in renders.
