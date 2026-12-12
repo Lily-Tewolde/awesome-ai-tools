@@ -13,3 +13,4 @@ Fun ways to learn something new, from coding to how a car works.
 - **[Human Atlas](https://atlas.taim.best)**: An interactive 3D atlas of the human body. Show the organ systems and look at each part up close.
 - **[Codédex](https://www.codedex.io)**: Learn to code like you're playing a game, set in a fantasy world. For kids and adults.
 - **[EngGroom](https://www.enggroom.com)**: Free engineering projects with source code, mostly for final-year students. It looks a little old.
+- **[Coddy](https://coddy.tech)**: Free bite-size lessons for Python, JavaScript, SQL and 15+ other languages, plus math and science.
