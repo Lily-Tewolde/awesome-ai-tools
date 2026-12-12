@@ -1,3 +1,5 @@
+[Back to all categories](../README.md)
+
 # Tools I use to build apps
 
 *Updated Nov 2026*
@@ -313,6 +315,8 @@ flowchart TD
 
 ---
 
-Know a tool I should add? [Suggest a tool](https://github.com/Lily-Tewolde/awesome-ai-tools/issues) and tell me why you love it.
+[Back to all categories](../README.md)
+
+Know a tool I should add? [Suggest a tool](https://github.com/Lily-Tewolde/things-i-love-on-the-internet/issues) and tell me why you love it.
 
 Made by [Lily Tewolde](https://github.com/Lily-Tewolde). Find me on TikTok at [@lilytewolde](https://www.tiktok.com/@lilytewolde) and on Instagram at [@promptesss](https://www.instagram.com/promptesss).
