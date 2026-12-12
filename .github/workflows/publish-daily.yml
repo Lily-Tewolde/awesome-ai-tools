@@ -1,5 +1,6 @@
-# Publishes one find a day from queue/queue.json, as its own commit.
-# If the queue is empty, it skips the day and changes nothing.
+# Publishes one find a day from my private queue, as its own commit.
+# The queue lives in a private repo, so upcoming finds stay hidden until they go live.
+# If the queue is empty, or the queue key isn't set up, it skips the day and changes nothing.
 name: Publish a find
 
 on:
@@ -14,22 +15,58 @@ concurrency:
   group: publish-a-find
   cancel-in-progress: false
 
+env:
+  QUEUE_REPO: Lily-Tewolde/things-i-love-queue
+
 jobs:
   publish:
     runs-on: ubuntu-latest
     steps:
-      - uses: actions/checkout@v4
+      - name: Check the queue key is set up
+        id: key
+        env:
+          QUEUE_TOKEN: ${{ secrets.QUEUE_TOKEN }}
+        run: |
+          if [ -z "$QUEUE_TOKEN" ]; then
+            echo "The QUEUE_TOKEN secret isn't set up yet, so nothing was published today." >> "$GITHUB_STEP_SUMMARY"
+            echo "ready=false" >> "$GITHUB_OUTPUT"
+          else
+            echo "ready=true" >> "$GITHUB_OUTPUT"
+          fi
+
+      - name: Get the public site
+        if: steps.key.outputs.ready == 'true'
+        uses: actions/checkout@v4
+        with:
+          path: site
+
+      - name: Get the private queue
+        if: steps.key.outputs.ready == 'true'
+        uses: actions/checkout@v4
+        with:
+          repository: ${{ env.QUEUE_REPO }}
+          token: ${{ secrets.QUEUE_TOKEN }}
+          path: queue
 
       - name: Publish the next find
+        if: steps.key.outputs.ready == 'true'
+        env:
+          QUEUE_FILE: ${{ github.workspace }}/queue/queue.json
         run: |
+          cd site
           message="$(python3 scripts/publish_next.py)"
           if [ -z "$message" ]; then
             echo "The queue is empty, so nothing was published today." >> "$GITHUB_STEP_SUMMARY"
             exit 0
           fi
-          git config user.name "Lily Tewolde"
-          git config user.email "275556488+Lily-Tewolde@users.noreply.github.com"
+          for repo in . ../queue; do
+            git -C "$repo" config user.name "Lily Tewolde"
+            git -C "$repo" config user.email "275556488+Lily-Tewolde@users.noreply.github.com"
+          done
           git add -A
           git commit -m "$message"
           git push
+          git -C ../queue add queue.json
+          git -C ../queue commit -m "Published: ${message#Add }"
+          git -C ../queue push
           echo "$message" >> "$GITHUB_STEP_SUMMARY"

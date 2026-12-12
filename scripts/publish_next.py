@@ -1,4 +1,6 @@
-"""Publish the next find from queue/queue.json.
+"""Publish the next find from the queue.
+
+The queue file lives in a private repo. QUEUE_FILE points to it.
 
 Takes the first find in the queue, adds it to its category page (or pages),
 creates the page and the front-page row if the category is new, and removes
@@ -11,7 +13,7 @@ import os
 import sys
 
 ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
-QUEUE = os.path.join(ROOT, "queue", "queue.json")
+QUEUE = os.environ.get("QUEUE_FILE", os.path.join(ROOT, "queue", "queue.json"))
 CATEGORIES = os.path.join(ROOT, "queue", "categories.json")
 README = os.path.join(ROOT, "README.md")
 MARKER = "More categories are coming as I add things."
@@ -67,6 +69,8 @@ def add_to_category(slug, find, line, categories):
 
 
 def main():
+    if not os.path.exists(QUEUE):
+        sys.exit(f"Can't find the queue at {QUEUE}")
     queue = load(QUEUE)
     if not queue:
         return
