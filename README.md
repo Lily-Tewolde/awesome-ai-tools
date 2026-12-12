@@ -18,6 +18,7 @@ I'm always finding cool tools and websites, so I'm keeping them all here. Whenev
 | [Games and fun](categories/games-and-fun.md) | Games, guides and generators |
 | [Food and cooking](categories/food-and-cooking.md) | Recipes and meal ideas |
 | [Books and reading](categories/books-and-reading.md) | Free books and ebooks |
+| [Content creation](categories/content-creation.md) | Video effects and tools for making content |
 
 More categories are coming as I add things.
 

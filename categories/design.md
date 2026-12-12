@@ -14,3 +14,4 @@ Design inspo, color tools and design systems I like.
 - **[Apple Human Interface Guidelines](https://developer.apple.com/design/human-interface-guidelines)**: Apple's guide to designing apps that feel right on iPhone, iPad, Mac and more. I use it as a reference.
 - **[Realtime Colors](https://www.realtimecolors.com)** (Beginner): Try a color palette and fonts on a real website layout before you commit to them.
 - **[Adobe Color](https://color.adobe.com)** (Beginner): The color wheel. Build palettes with color theory rules and check your contrast.
+- **[TextMatchCut](https://textmatchcut.app)** (Beginner): Make those text match cut videos where one word stays put while newspaper clippings flip behind it. Free, with no watermark.
