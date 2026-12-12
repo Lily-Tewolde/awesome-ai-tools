@@ -8,3 +8,4 @@ Tools to see what's findable about you online, and to test how secure things are
 
 - **[Sherlock](https://github.com/sherlock-project/sherlock)** (Advanced): Type in a username and see every social network it's registered on. It runs from the terminal.
 - **[SpiderFoot](https://github.com/smicallef/spiderfoot)** (Advanced): Give it a name, email, domain or IP address and it scans hundreds of public sources to show what's findable about it.
+- **[PentestGPT](https://github.com/GreyDGL/PentestGPT)** (Advanced): The original open source research project that uses AI to automate penetration testing. You install and run it yourself.
