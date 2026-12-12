@@ -1,0 +1,62 @@
+{
+  "studying-and-learning": {
+    "title": "Studying and learning",
+    "intro": "Fun ways to learn something new, from coding to how a car works.",
+    "blurb": "Interactive courses, 3D lessons and study tools"
+  },
+  "deals-and-shopping": {
+    "title": "Deals and shopping",
+    "intro": "Sites that help you shop smarter.",
+    "blurb": "Deal roundups and the tricks apps use to get you spending"
+  },
+  "online-safety-and-privacy": {
+    "title": "Online safety and privacy",
+    "intro": "Tools to see what's findable about you online, and to test how secure things are.\n\n⚠️ Only use these on yourself, or on systems you have permission to test.",
+    "blurb": "See what's out there about you, and test how secure things are"
+  },
+  "design": {
+    "title": "Design",
+    "intro": "Design inspo, color tools and design systems I like.",
+    "blurb": "Inspo, color tools, mockups and design systems"
+  },
+  "building-for-the-web": {
+    "title": "Building for the web",
+    "intro": "Tools for building and running websites, a lot of them made to work with coding agents.",
+    "blurb": "Dev tools and skills for your coding agent"
+  },
+  "money": {
+    "title": "Money",
+    "intro": "Tools for budgeting and keeping track of your money.",
+    "blurb": "Budgeting and personal finance"
+  },
+  "games-and-fun": {
+    "title": "Games and fun",
+    "intro": "Fun stuff for when you need a break.",
+    "blurb": "Games, guides and generators"
+  },
+  "food-and-cooking": {
+    "title": "Food and cooking",
+    "intro": "Food and recipe sites.",
+    "blurb": "Recipes and meal ideas"
+  },
+  "books-and-reading": {
+    "title": "Books and reading",
+    "intro": "Places to find and read books.",
+    "blurb": "Free books and ebooks"
+  },
+  "content-creation": {
+    "title": "Content creation",
+    "intro": "Tools for making videos and content.",
+    "blurb": "Video effects and tools for making content"
+  },
+  "news-and-world": {
+    "title": "News and world",
+    "intro": "Keep up with what's happening around the world.",
+    "blurb": "What's happening around the world"
+  },
+  "travel": {
+    "title": "Travel",
+    "intro": "Handy when you're on the go.",
+    "blurb": "Handy stuff for when you're away"
+  }
+}

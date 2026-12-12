@@ -1,0 +1,35 @@
+# Publishes one find a day from queue/queue.json, as its own commit.
+# If the queue is empty, it skips the day and changes nothing.
+name: Publish a find
+
+on:
+  schedule:
+    - cron: "23 17 * * *" # 10:23 am Vancouver time
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+concurrency:
+  group: publish-a-find
+  cancel-in-progress: false
+
+jobs:
+  publish:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+
+      - name: Publish the next find
+        run: |
+          message="$(python3 scripts/publish_next.py)"
+          if [ -z "$message" ]; then
+            echo "The queue is empty, so nothing was published today." >> "$GITHUB_STEP_SUMMARY"
+            exit 0
+          fi
+          git config user.name "Lily Tewolde"
+          git config user.email "275556488+Lily-Tewolde@users.noreply.github.com"
+          git add -A
+          git commit -m "$message"
+          git push
+          echo "$message" >> "$GITHUB_STEP_SUMMARY"
