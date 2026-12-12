@@ -1,0 +1,35 @@
+# Things I love on the internet
+
+*Updated Dec 2026*
+
+I'm always finding cool tools and websites, so I'm keeping them all here. Whenever I find something worth sharing, I add it under what it's for.
+
+## Browse by category
+
+| Category | What's in it |
+|---|---|
+| [Tools to build apps](categories/build-apps.md) | What I use to plan, design, build and track apps, plus starter stacks and a real build of mine |
+
+More categories are coming as I add things.
+
+## How each find is listed
+
+Every find gets:
+
+1. The name and a link
+2. A short note on what it is
+3. My take, when I have one
+
+Tools also get a level, so you know how technical they are. Websites don't need one.
+
+| Level | What it means |
+|---|---|
+| **Beginner** | No code needed. Sign up and start. |
+| **Intermediate** | Some setup or technical comfort needed. |
+| **Advanced** | You write or wire up code. |
+
+---
+
+Know something I should add? [Suggest it](https://github.com/Lily-Tewolde/things-i-love-on-the-internet/issues) and tell me why you love it.
+
+Made by [Lily Tewolde](https://github.com/Lily-Tewolde). Find me on TikTok at [@lilytewolde](https://www.tiktok.com/@lilytewolde) and on Instagram at [@promptesss](https://www.instagram.com/promptesss).
