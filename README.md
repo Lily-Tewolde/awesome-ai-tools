@@ -15,6 +15,7 @@ I'm always finding cool tools and websites, so I'm keeping them all here. Whenev
 | [Design](categories/design.md) | Inspo, color tools, mockups and design systems |
 | [Building for the web](categories/building-for-the-web.md) | Dev tools and skills for your coding agent |
 | [Money](categories/money.md) | Budgeting and personal finance |
+| [Games and fun](categories/games-and-fun.md) | Games, guides and generators |
 
 More categories are coming as I add things.
 
