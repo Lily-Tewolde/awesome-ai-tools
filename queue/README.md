@@ -2,9 +2,9 @@
 
 # The find queue
 
-New finds wait here before they go live. Every day at 10:23 am Vancouver time, the top find in `queue.json` gets added to its category page as its own commit. If the queue is empty, nothing happens that day.
+New finds wait in a private queue before they go live, so nobody sees them early. Every day at 10:23 am Vancouver time, the top find gets added to its category page here as its own commit. If the queue is empty, nothing happens that day.
 
-Each find looks like this:
+Each find in the queue looks like this:
 
 ```json
 {
