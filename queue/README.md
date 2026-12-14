@@ -2,7 +2,7 @@
 
 # The find queue
 
-New finds wait in a private queue before they go live, so nobody sees them early. Every day at 10:23 am Vancouver time, the top find gets added to its category page here as its own commit. If the queue is empty, nothing happens that day.
+New finds wait in a private queue before they go live, so nobody sees them early. Every day, the top find gets added to its category page here as its own commit. The job tries at 8:17 am, 12:17 pm, 4:17 pm and 8:17 pm Vancouver time, and only publishes once a day, so a late or skipped run gets caught by the next one. If the queue is empty, nothing happens that day.
 
 Each find in the queue looks like this:
 
