@@ -1,11 +1,16 @@
 # Publishes one find a day from my private queue, as its own commit.
 # The queue lives in a private repo, so upcoming finds stay hidden until they go live.
-# If the queue is empty, or the queue key isn't set up, it skips the day and changes nothing.
+# GitHub can start scheduled runs hours late or skip them, so it tries four times a day
+# and only publishes if nothing has gone out yet that day, Vancouver time.
+# If the queue is empty, or the queue key isn't set up, it skips and changes nothing.
 name: Publish a find
 
 on:
   schedule:
-    - cron: "23 17 * * *" # 10:23 am Vancouver time
+    - cron: "17 15 * * *" # 8:17 am Vancouver time
+    - cron: "17 19 * * *" # 12:17 pm
+    - cron: "17 23 * * *" # 4:17 pm
+    - cron: "17 3 * * *" # 8:17 pm
   workflow_dispatch:
 
 permissions:
@@ -47,13 +52,24 @@ jobs:
           repository: ${{ env.QUEUE_REPO }}
           token: ${{ secrets.QUEUE_TOKEN }}
           path: queue
+          fetch-depth: 0
 
       - name: Publish the next find
         if: steps.key.outputs.ready == 'true'
         env:
           QUEUE_FILE: ${{ github.workspace }}/queue/queue.json
+          # Commits carry Vancouver time, so each find counts on the right day of my graph.
+          TZ: America/Vancouver
         run: |
           cd site
+          if [ "$GITHUB_EVENT_NAME" = "schedule" ]; then
+            last="$(git -C ../queue log --grep='^Published:' -1 --format=%ct)"
+            today="$(TZ=America/Vancouver date +%F)"
+            if [ -n "$last" ] && [ "$(TZ=America/Vancouver date -d "@$last" +%F)" = "$today" ]; then
+              echo "A find already went out today, so this run skipped." >> "$GITHUB_STEP_SUMMARY"
+              exit 0
+            fi
+          fi
           message="$(python3 scripts/publish_next.py)"
           if [ -z "$message" ]; then
             echo "The queue is empty, so nothing was published today." >> "$GITHUB_STEP_SUMMARY"
