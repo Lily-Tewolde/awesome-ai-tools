@@ -21,6 +21,7 @@ I'm always finding cool tools and websites, so I'm keeping them all here. Whenev
 | [Content creation](categories/content-creation.md) | Video effects and tools for making content |
 | [News and world](categories/news-and-world.md) | What's happening around the world |
 | [Travel](categories/travel.md) | Handy stuff for when you're away |
+| [Productivity](categories/productivity.md) | Shortcuts and time-savers for everyday work |
 
 More categories are coming as I add things.
 
