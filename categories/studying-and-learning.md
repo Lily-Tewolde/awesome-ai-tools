@@ -16,3 +16,4 @@ Fun ways to learn something new, from coding to how a car works.
 - **[Old Maps Online](https://www.oldmapsonline.org)**: Pick a spot on the map and find old maps of it from libraries around the world.
 - **[LearnHarness](https://github.com/amosblomqvist/learnharness)** (Advanced): A free open source desktop app that uses AI agents to check what you know, plan what to learn next, teach you step by step and quiz you.
 - **[roadmap.sh](https://roadmap.sh)**: Free step-by-step learning roadmaps for tech roles and skills, from frontend and backend to AI engineer and product manager.
+- **[Wayback Machine](https://web.archive.org)**: The Internet Archive's time machine for websites. Type in any address and see how it looked years ago, or save a page yourself.
